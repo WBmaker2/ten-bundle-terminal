@@ -36,7 +36,7 @@ export function StartScreen({ onStart, onOpenTeacherGuide }: {
           <span className="hero-sticker" aria-hidden="true">10개가 모이면 출발!</span>
           <Image
             className="hero-art"
-            src="/images/parcel-terminal-hero-v1.webp"
+            src="images/parcel-terminal-hero-v1.webp"
             width="1400"
             height="768"
             alt=""
