@@ -669,17 +669,17 @@ ten-bundle-terminal/
 
 **Files:**
 
-- Create: `/Users/kimhongnyeon/Dev/codex/ten-bundle-terminal/package.json`
-- Create: `/Users/kimhongnyeon/Dev/codex/ten-bundle-terminal/index.html`
-- Create: `/Users/kimhongnyeon/Dev/codex/ten-bundle-terminal/vite.config.ts`
-- Create: `/Users/kimhongnyeon/Dev/codex/ten-bundle-terminal/vitest.config.ts`
-- Create: `/Users/kimhongnyeon/Dev/codex/ten-bundle-terminal/playwright.config.ts`
-- Create: `/Users/kimhongnyeon/Dev/codex/ten-bundle-terminal/scripts/check-file-lengths.mjs`
-- Create: `/Users/kimhongnyeon/Dev/codex/ten-bundle-terminal/scripts/check-content.mjs`
-- Create: `/Users/kimhongnyeon/Dev/codex/ten-bundle-terminal/src/main.tsx`
-- Create: `/Users/kimhongnyeon/Dev/codex/ten-bundle-terminal/src/app/App.tsx`
-- Create: `/Users/kimhongnyeon/Dev/codex/ten-bundle-terminal/src/components/AppErrorBoundary.tsx`
-- Create: `/Users/kimhongnyeon/Dev/codex/ten-bundle-terminal/src/test/setup.ts`
+- Create: `~/Dev/codex/ten-bundle-terminal/package.json`
+- Create: `~/Dev/codex/ten-bundle-terminal/index.html`
+- Create: `~/Dev/codex/ten-bundle-terminal/vite.config.ts`
+- Create: `~/Dev/codex/ten-bundle-terminal/vitest.config.ts`
+- Create: `~/Dev/codex/ten-bundle-terminal/playwright.config.ts`
+- Create: `~/Dev/codex/ten-bundle-terminal/scripts/check-file-lengths.mjs`
+- Create: `~/Dev/codex/ten-bundle-terminal/scripts/check-content.mjs`
+- Create: `~/Dev/codex/ten-bundle-terminal/src/main.tsx`
+- Create: `~/Dev/codex/ten-bundle-terminal/src/app/App.tsx`
+- Create: `~/Dev/codex/ten-bundle-terminal/src/components/AppErrorBoundary.tsx`
+- Create: `~/Dev/codex/ten-bundle-terminal/src/test/setup.ts`
 
 - [ ] **1.1 별도 작업공간에서 Vite React TypeScript 정적 앱과 Git 저장소를 구성합니다.**
 - [ ] **1.2 Vitest, Testing Library, Playwright, `@axe-core/playwright`, ESLint와 `lint`, `typecheck`, `test`, `test:e2e`, `build`, `check:lines`, `check:content` 명령을 구성합니다.**
@@ -965,7 +965,7 @@ Commit: `docs: complete ten bundle quality checks`
 - 구현·리뷰 과정에서 하위 에이전트를 구성하면 `gpt-5.6-luna`를 사용합니다.
 - 구현자는 Task 1부터 순서대로 진행하며 한 Task의 테스트와 검사가 끝나기 전 다음 Task로 넘어가지 않습니다.
 - 현재 `vibecoding-lab` 저장소에는 이 계획 문서만 두고 실제 앱은 독립 저장소에서 구현합니다.
-- 새 저장소를 만들기 전에 `/Users/kimhongnyeon/Dev/codex/ten-bundle-terminal`을 별도 Codex 작업공간으로 열거나 명시적 쓰기 권한을 확보합니다.
+- 새 저장소를 만들기 전에 `~/Dev/codex/ten-bundle-terminal`을 별도 Codex 작업공간으로 열거나 명시적 쓰기 권한을 확보합니다.
 - 교육과정 연결, 수량 모형, 100 경계, 미션 값, 읽기 카드가 달라지면 구현보다 이 계획과 교육 문서를 먼저 갱신합니다.
 - 수량 계산, 교환, 수량표 검토, 정리 질문 검토, 세션 상태, UI 모션을 한 파일이나 상태에 결합하지 않습니다.
 - 실제 학생 데이터, 자동 난이도, 자유 수 만들기, 덧셈·뺄셈 확장은 MVP 범위 변경으로 보고 별도 교육 검토를 거칩니다.
